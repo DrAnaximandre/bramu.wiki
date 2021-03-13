@@ -28,4 +28,10 @@ One needs to install [muselsl](https://github.com/alexandrebarachant/muse-lsl).
 
 Then run in a terminal:
 
-`muselsl stream`
+`muselsl list`
+
+If your Bluetooth finds your Muse, you should have a MAC address. 
+
+`muselsl stream --address <your mac address>`
+
+
