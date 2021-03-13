@@ -1,4 +1,4 @@
 Welcome to the bramu wiki!
 
 
-* [Insallation](https://github.com/DrAnaximandre/bramu/wiki/Installation)
+* [Insall](https://github.com/DrAnaximandre/bramu/wiki/Install)
