@@ -1,4 +1,4 @@
-# Installation on Ubuntu 20.04
+# On Ubuntu 20.04
 
 ## bramu 
 The advised Python version is 3.7 but the code might work with a higher version. 
