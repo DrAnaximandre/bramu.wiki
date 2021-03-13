@@ -5,6 +5,7 @@ The advised Python version is 3.7 but the code might work with a higher version.
 It is advised to create a new virtual environment.
 One can do so with Anaconda:
 `conda create -n bramu python=3.7`
+`conda activate bramu`
 
 ## Dependencies
 Some dependencies are tricky to install without Anaconda.
